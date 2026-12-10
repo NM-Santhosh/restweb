@@ -335,7 +335,13 @@ Publish the website in Localhost.
 
 ## OUTPUT:
 
-<img width="1907" height="898" alt="image" src="https://github.com/user-attachments/assets/3ca2679b-c58c-48b4-af28-e2989d5d43cc" />
+<img width="1917" height="973" alt="image" src="https://github.com/user-attachments/assets/b36d76d5-aeca-4e6d-a4bb-043ef1b9a662" />
+<img width="1417" height="901" alt="image" src="https://github.com/user-attachments/assets/b8fc8f16-65b6-427b-9ea1-4ed8cac5db9a" />
+<img width="1407" height="933" alt="image" src="https://github.com/user-attachments/assets/a2551566-a8aa-4ea1-9c46-d6cbb8ab76a8" />
+<img width="1405" height="777" alt="image" src="https://github.com/user-attachments/assets/6e763761-6151-45be-9aa0-b897fe7fbc1b" />
+
+
+
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
